@@ -1,0 +1,8 @@
+{
+  "version": "unreviewed-empty-2026-10-06",
+  "qa_validated": false,
+  "retrieval_threshold": null,
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_dim": 1024,
+  "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181"
+}

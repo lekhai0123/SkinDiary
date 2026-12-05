@@ -1,0 +1,529 @@
+[
+  {
+    "ma_tai_lieu": "skin31-00",
+    "ma_lop": "skin31-00",
+    "tieu_de": "Dày sừng ánh sáng",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/actinic-keratosis",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Dày sừng ánh sáng là tổn thương da liên quan đến tổn hại do ánh nắng. Tổn thương có thể là vùng sần, có vảy ở da thường tiếp xúc nắng."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-01",
+    "ma_lop": "skin31-01",
+    "tieu_de": "Ung thư biểu mô tế bào đáy",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/basal-cell-carcinoma",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Ung thư biểu mô tế bào đáy là một loại ung thư da có thể xâm lấn mô tại chỗ. Việc xác định loại tổn thương cần đánh giá chuyên môn, không thể kết luận từ ảnh nhật ký."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-02",
+    "ma_lop": "skin31-02",
+    "tieu_de": "Bệnh Darier",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/darier-disease",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Bệnh Darier là bệnh da có yếu tố di truyền. Các sẩn có vảy hoặc đóng mài thường xuất hiện tại vùng nhiều tuyến bã và các nếp gấp da. Bác sĩ có thể cần sinh thiết để xác định bệnh."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-03",
+    "ma_lop": "skin31-03",
+    "tieu_de": "U xơ da",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/dermatofibroma",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "U xơ da là một nốt xơ lành tính thường gặp, hay xuất hiện ở cẳng chân. Thuật ngữ lành tính mô tả bệnh đã được xác định, không chứng minh một nốt bất kỳ trong ảnh là an toàn."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-04",
+    "ma_lop": "skin31-04",
+    "tieu_de": "Epidermolysis bullosa pruriginosa",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/epidermolysis-bullosa-pruriginosa",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Epidermolysis bullosa pruriginosa là một dạng hiếm của bệnh ly thượng bì bóng nước loạn dưỡng, liên quan đến biến đổi gen collagen loại VII. Biểu hiện có thể khác nhau giữa các trường hợp."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-05",
+    "ma_lop": "skin31-05",
+    "tieu_de": "Bệnh Hailey–Hailey",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/benign-familial-pemphigus",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Bệnh Hailey–Hailey là bệnh da di truyền có thể gây các đợt tổn thương phồng rộp hoặc trợt da, thường ở nếp gấp. Bệnh này khác với pemphigus tự miễn dù tên gọi có thể gây nhầm lẫn."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-06",
+    "ma_lop": "skin31-06",
+    "tieu_de": "Herpes simplex",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/herpes-simplex",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Herpes simplex là nhiễm virus herpes simplex. Bệnh có thể gây các đợt mụn nước tái phát; virus cũng có thể lan tới vùng da khác. Việc đánh giá cần xét đến vị trí và tình trạng của người bệnh."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-07",
+    "ma_lop": "skin31-07",
+    "tieu_de": "Chốc",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/impetigo",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Chốc là nhiễm khuẩn da nông có tính lây truyền. Biểu hiện có thể gồm mụn mủ và vùng trợt đóng mài màu mật ong."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-08",
+    "ma_lop": "skin31-08",
+    "tieu_de": "Ấu trùng di chuyển dưới da",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/cutaneous-larva-migrans",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Ấu trùng di chuyển dưới da là nhiễm ký sinh trùng ở da, thường liên quan đến ấu trùng giun móc của động vật. Thuật ngữ này mô tả một bệnh cần được phân biệt với các nguyên nhân gây ban da khác."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-09",
+    "ma_lop": "skin31-09",
+    "tieu_de": "Bệnh phong thể trung gian",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/leprosy",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Bệnh phong có các biểu hiện nằm trên một phổ phụ thuộc đáp ứng miễn dịch. Thể trung gian nằm giữa hai cực của phổ này; không thể xác định thể bệnh chỉ bằng ảnh chụp da."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-10",
+    "ma_lop": "skin31-10",
+    "tieu_de": "Bệnh phong thể u",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/leprosy",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Bệnh phong thể u thuộc phía phổ bệnh có đáp ứng miễn dịch hạn chế đối với tác nhân gây bệnh. Phân loại cần đánh giá lâm sàng và các xét nghiệm phù hợp."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-11",
+    "ma_lop": "skin31-11",
+    "tieu_de": "Bệnh phong thể củ",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/leprosy",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Bệnh phong thể củ nằm về phía phổ bệnh có đáp ứng miễn dịch mạnh với tác nhân gây bệnh. Phân loại thể bệnh không thể dựa riêng vào ảnh nhật ký."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-12",
+    "ma_lop": "skin31-12",
+    "tieu_de": "Lichen phẳng",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/lichen-planus",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Lichen phẳng là tình trạng viêm mạn tính có thể ảnh hưởng da và bề mặt niêm mạc. Bệnh liên quan đến phản ứng miễn dịch; biểu hiện và vị trí tổn thương cần được đánh giá trực tiếp."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-13",
+    "ma_lop": "skin31-13",
+    "tieu_de": "Lupus ban đỏ dạng đĩa",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/discoid-lupus-erythematosus",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Lupus ban đỏ dạng đĩa là một dạng lupus ở da. Tổn thương có thể để lại sẹo và thay đổi sắc tố; khi da đầu bị ảnh hưởng có thể có rụng tóc do sẹo."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-14",
+    "ma_lop": "skin31-14",
+    "tieu_de": "U hắc tố — dấu hiệu cần khám",
+    "duong_dan_nguon": "https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "AAD",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "when_to_seek_care",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "ABCDE là cách ghi nhớ dấu hiệu cần chú ý: bất đối xứng, bờ không đều, nhiều màu, đường kính và sự thay đổi. U hắc tố có thể nhỏ hơn 6 mm, nên kích thước nhỏ không loại trừ bệnh. Nốt mới, khác các nốt khác hoặc thay đổi, ngứa hay chảy máu cần được bác sĩ da liễu đánh giá."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-15",
+    "ma_lop": "skin31-15",
+    "tieu_de": "U mềm lây",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/molluscum-contagiosum",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "U mềm lây là nhiễm virus ở da, thường gặp ở trẻ em. Tổn thương thường là các sẩn thành cụm có lõm ở giữa. Gãi hoặc cạo có thể làm lan tổn thương sang vị trí khác."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-16",
+    "ma_lop": "skin31-16",
+    "tieu_de": "Mycosis fungoides",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/mycosis-fungoides",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Mycosis fungoides là một dạng lymphoma tế bào T ở da, không phải nhiễm nấm dù tên gọi dễ gây nhầm. Các mảng da có thể giống những tình trạng viêm khác; xác định bệnh cần đánh giá chuyên khoa."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-17",
+    "ma_lop": "skin31-17",
+    "tieu_de": "U sợi thần kinh",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/neurofibromatosis",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "U sợi thần kinh là một nhóm bệnh di truyền thần kinh–da. Bệnh có thể ảnh hưởng da, hệ thần kinh, xương và mô mềm; một ảnh tổn thương da không thể phản ánh đầy đủ tình trạng."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-18",
+    "ma_lop": "skin31-18",
+    "tieu_de": "Nốt ruồi tế bào sắc tố",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/melanocytic-naevus",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Nốt ruồi tế bào sắc tố là tổn thương thường gặp do sự tăng sinh khu trú của tế bào sắc tố. Tên nhãn Nevus trong dataset cần xác minh phạm vi trước khi ánh xạ thành chẩn đoán cụ thể."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-19",
+    "ma_lop": "skin31-19",
+    "tieu_de": "Confluent and reticulated papillomatosis",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/confluent-and-reticulated-papillomatosis",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Confluent and reticulated papillomatosis là một tình trạng da không thường gặp, ảnh hưởng thân mình, cổ và nách. Các sẩn có thể liên kết thành mảng và có dạng lưới ở rìa."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-20",
+    "ma_lop": "skin31-20",
+    "tieu_de": "Chấy đầu",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/head-lice",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Chấy đầu là tình trạng ký sinh chấy trên tóc và da đầu. Vảy trắng quanh chân tóc không tự chứng minh có chấy; cần tìm dấu hiệu phù hợp để phân biệt."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-21",
+    "ma_lop": "skin31-21",
+    "tieu_de": "Pigmented Benign Keratosis — cần xác minh nhãn",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/seborrhoeic-keratosis",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Phạm vi nhãn",
+        "noi_dung": "Đây là ghi chú phạm vi dataset, không phải disease card hoàn chỉnh. Nhãn Pigmented Benign Keratosis có thể là nhóm nhãn; chưa được xác minh đồng nhất với dày sừng tiết bã. Không dùng nội dung về một bệnh riêng để đại diện cả nhóm khi chưa kiểm tra mapping."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-22",
+    "ma_lop": "skin31-22",
+    "tieu_de": "Vảy phấn hồng",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/pityriasis-rosea",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Vảy phấn hồng là bệnh phát ban thường tự giới hạn. Ban có thể bắt đầu bằng một mảng báo trước, sau đó xuất hiện thêm các tổn thương trên thân mình; ngứa có thể gặp."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-23",
+    "ma_lop": "skin31-23",
+    "tieu_de": "Porokeratosis Actinic — cần xác minh phân nhóm",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/disseminated-superficial-actinic-porokeratosis",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Phạm vi nhãn",
+        "noi_dung": "Disseminated superficial actinic porokeratosis là một dạng rối loạn sừng hóa với tổn thương thường ở vùng tiếp xúc ánh nắng. Nhãn Porokeratosis Actinic của dataset cần được kiểm tra trước khi khẳng định tương ứng chính xác với phân nhóm này."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-24",
+    "ma_lop": "skin31-24",
+    "tieu_de": "Vảy nến",
+    "duong_dan_nguon": "https://www.aad.org/public/diseases/psoriasis/what",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "AAD",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Vảy nến làm tế bào da được tạo ra nhanh hơn bình thường, tích tụ thành các vùng da nổi hoặc có vảy. Vảy nến không lây truyền giữa người với người."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-25",
+    "ma_lop": "skin31-25",
+    "tieu_de": "Dày sừng tiết bã",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/seborrhoeic-keratosis",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Dày sừng tiết bã là tổn thương da lành tính. Một số tổn thương có thể trông giống ung thư da; khi còn nghi ngờ, bác sĩ có thể cần sinh thiết để phân biệt."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-26",
+    "ma_lop": "skin31-26",
+    "tieu_de": "Ung thư biểu mô tế bào vảy ở da",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/cutaneous-squamous-cell-carcinoma",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Ung thư biểu mô tế bào vảy ở da là một loại ung thư xuất phát từ tế bào sừng. Tổn thương có thể là nốt hoặc mảng có vảy, đóng mài hay loét; cần đánh giá chuyên môn để xác định."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-27",
+    "ma_lop": "skin31-27",
+    "tieu_de": "Nấm da thân",
+    "duong_dan_nguon": "https://www.cdc.gov/ringworm/signs-symptoms/",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "CDC",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Nấm da thân có thể gây ban dạng vòng và ngứa. Ban có thể có vùng giữa tương đối rõ hoặc có vảy và bờ hơi gồ. Màu sắc biểu hiện có thể khác nhau tùy màu da."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-28",
+    "ma_lop": "skin31-28",
+    "tieu_de": "Tinea nigra",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/tinea-nigra",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Tinea nigra là nhiễm nấm mốc nông ở da, thường biểu hiện thành mảng nâu hoặc đen dai dẳng ở lòng bàn tay hoặc lòng bàn chân. Cần phân biệt với những nguyên nhân khác của tổn thương sắc tố."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-29",
+    "ma_lop": "skin31-29",
+    "tieu_de": "Tungiasis",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/tungiasis",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Thông tin ban đầu",
+        "noi_dung": "Tungiasis là tình trạng bọ chét Tunga penetrans hoặc loài liên quan chui vào da. Bàn chân là vị trí thường gặp; việc xử trí cần tránh tự suy diễn từ ảnh."
+      }
+    ]
+  },
+  {
+    "ma_tai_lieu": "skin31-30",
+    "ma_lop": "skin31-30",
+    "tieu_de": "Vascular lesion — nhóm tổn thương mạch máu",
+    "duong_dan_nguon": "https://dermnetnz.org/topics/vascular-proliferations-and-abnormalities-of-blood-vessels",
+    "ngay_truy_cap": "2026-10-06",
+    "don_vi_xuat_ban": "DermNet",
+    "loai_noi_dung": "tom_tat_tieng_viet_ban_thao",
+    "da_duyet": false,
+    "muc": [
+      {
+        "loai": "overview",
+        "tieu_de": "Phạm vi nhãn",
+        "noi_dung": "Vascular lesion là tên nhóm tổn thương liên quan đến mạch máu, không phải một bệnh duy nhất. Cần xác minh các loại tổn thương thực tế trong dataset trước khi xây dựng thẻ bệnh và ánh xạ model."
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+# secrets and local data
+.env
+**/infra/runtime/
+**/infra/backups/
+**/infra/postgres-data/
+**/infra/qdrant-storage/
+server/snapshots/
+local.properties
+*.jks
+*.keystore
+# environments, caches, build output
+.venv/
+venv/
+**/ocr/.env/
+**/ocr/.paddle-env/
+**/cache/
+**/.cache/
+**/paddle-cache/
+__pycache__/
+.pytest_cache/
+.gradle/
+.kotlin/
+build/
+node_modules/
+*.log
+.idea/
+*.iml
+# large artefacts
+*.pth
+*.snapshot
+*.traineddata
+test/data/
+**/output/
+**/outputs/
+# dataset images and file lists are not redistributed
+test/manifest.csv
+android/app/src/androidTest/assets/report-photo-fixture.jpg

@@ -1,0 +1,29 @@
+{
+  "source": {
+    "tieu_de": "Hướng dẫn chẩn đoán và điều trị các bệnh Da liễu — Bộ Y tế 2023",
+    "don_vi_phat_hanh": "Bộ Y tế",
+    "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-4416-QD-BYT-ngay-06-thang-12-nam-2023-cua-Bo-truong-Bo-Y-te-9469/?download=1&id=0",
+    "nam": 2023,
+    "phien_ban": "Ban hành kèm Quyết định 4416/QĐ-BYT ngày 06/12/2023",
+    "ngay_truy_cap": "2026-10-11"
+  },
+  "pdf_sha256": "feae3ec92d375a75734880ce03877afcb9d83c605b60e3e27f736ad9c249bd24",
+  "pdf_pages": 474,
+  "pdf_bytes": 6891136,
+  "local_pdf": "infra/runtime/official-sources/byt-da-lieu-2023-source-0.pdf",
+  "official_attachment_page": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-4416-QD-BYT-ngay-06-thang-12-nam-2023-cua-Bo-truong-Bo-Y-te-9469/",
+  "version_verification": "https://dalieu.vn/su-kien-ra-mat-sach-huong-dan-chan-doan-va-dieu-tri-cac-benh-da-lieu-d4157.html",
+  "status": "extraction_complete_pending_review",
+  "extracted_chunks": 7080,
+  "empty_pages_requiring_review": [2, 4, 5, 64],
+  "admin_job_id": "62b05c77-21ae-4ff1-8f12-3886d83a2a9a",
+  "preflight_routes": {"native": 442, "hybrid": 32, "groups": 44},
+  "notes": [
+    "Chọn PDF đính kèm từ Sở Y tế Đồng Nai làm canonical; không ghép thêm bản đóng dấu nhận của tỉnh khác có nội dung tương tự.",
+    "Đã kiểm tra trang quyết định, bìa và mục lục bằng PDF renderer; trang đầu có ảnh scan và watermark text, cần OCR vùng ảnh.",
+    "Bài giới thiệu của bệnh viện chỉ xác minh quyết định/phiên bản; không làm nguồn nội dung y khoa cho KB.",
+    "Không tuyên bố đây là bản mới nhất cho mọi bệnh tới năm 2026; cần kiểm tra hướng dẫn riêng/cập nhật trước khi công bố.",
+    "Đã xử lý 474 trang và tạo 7080 chunk; trang 2, 4, 5, 64 chưa có nội dung trích xuất, cần đối chiếu PDF. Trang 64 có sơ đồ điều trị, không được coi là trang trắng.",
+    "Chưa duyệt chunk, chưa kiểm định retrieval/câu trả lời và chưa công bố cho app."
+  ]
+}

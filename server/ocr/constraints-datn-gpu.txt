@@ -1,0 +1,7 @@
+# CUDA/Pascal stack already present and verified in Khai's datn environment.
+torch==2.10.0+cu126
+torchvision==0.25.0+cu126
+numpy==2.0.2
+pillow==12.3.0
+timm==1.0.26
+docling-core==2.100.0

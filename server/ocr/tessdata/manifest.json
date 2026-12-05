@@ -1,0 +1,21 @@
+﻿{
+    "revision":  "e12c65a915945e4c28e237a9b52bc4a8f39a0cec",
+    "files":  [
+                  {
+                      "sha256":  "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba",
+                      "name":  "eng.traineddata"
+                  },
+                  {
+                      "sha256":  "b6b49293d95d0b6dbd8780174627e82c75be957b6f4ed9862155540d6b00bb45",
+                      "name":  "vie.traineddata"
+                  },
+                  {
+                      "sha256":  "9cf5d576fcc47564f11265841e5ca839001e7e6f38ff7f7aacf46d15a96b00ff",
+                      "name":  "osd.traineddata"
+                  },
+                  {
+                      "sha256":  "59d079bb75d8b3d7c839a3564580cb559e362c93a9d70f234e421c0c3e767e04",
+                      "name":  "configs/tsv"
+                  }
+              ]
+}

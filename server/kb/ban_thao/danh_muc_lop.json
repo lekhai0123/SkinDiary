@@ -1,0 +1,410 @@
+{
+  "nguon_mapping": "D:\\Project\\DATN\\app\\test\\models\\class_names.json",
+  "sha256_mapping": "64bcb796f1a4338d29c62146620d4283c7daf9a5fcb2dd823a4a46d47cf55e14",
+  "da_xac_minh": false,
+  "cac_lop": [
+    {
+      "ma_lop": "skin31-00",
+      "chi_so_lop_nghien_cuu": 0,
+      "ten_lop_nghien_cuu": "Actinic keratosis",
+      "ten_goi_ban_thao": "Dày sừng ánh sáng",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-01",
+      "chi_so_lop_nghien_cuu": 1,
+      "ten_lop_nghien_cuu": "Basal Cell Carcinoma",
+      "ten_goi_ban_thao": "Ung thư biểu mô tế bào đáy",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-02",
+      "chi_so_lop_nghien_cuu": 2,
+      "ten_lop_nghien_cuu": "Darier_s Disease",
+      "ten_goi_ban_thao": "Bệnh Darier",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-03",
+      "chi_so_lop_nghien_cuu": 3,
+      "ten_lop_nghien_cuu": "Dermatofibroma",
+      "ten_goi_ban_thao": "U xơ da",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-04",
+      "chi_so_lop_nghien_cuu": 4,
+      "ten_lop_nghien_cuu": "Epidermolysis Bullosa Pruriginosa",
+      "ten_goi_ban_thao": "Epidermolysis bullosa pruriginosa",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-05",
+      "chi_so_lop_nghien_cuu": 5,
+      "ten_lop_nghien_cuu": "Hailey-Hailey Disease",
+      "ten_goi_ban_thao": "Bệnh Hailey–Hailey",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-06",
+      "chi_so_lop_nghien_cuu": 6,
+      "ten_lop_nghien_cuu": "Herpes Simplex",
+      "ten_goi_ban_thao": "Herpes simplex",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-07",
+      "chi_so_lop_nghien_cuu": 7,
+      "ten_lop_nghien_cuu": "Impetigo",
+      "ten_goi_ban_thao": "Chốc",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-08",
+      "chi_so_lop_nghien_cuu": 8,
+      "ten_lop_nghien_cuu": "Larva Migrans",
+      "ten_goi_ban_thao": "Ấu trùng di chuyển dưới da",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-09",
+      "chi_so_lop_nghien_cuu": 9,
+      "ten_lop_nghien_cuu": "Leprosy Borderline",
+      "ten_goi_ban_thao": "Bệnh phong thể trung gian",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-10",
+      "chi_so_lop_nghien_cuu": 10,
+      "ten_lop_nghien_cuu": "Leprosy Lepromatous",
+      "ten_goi_ban_thao": "Bệnh phong thể u",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-11",
+      "chi_so_lop_nghien_cuu": 11,
+      "ten_lop_nghien_cuu": "Leprosy Tuberculoid",
+      "ten_goi_ban_thao": "Bệnh phong thể củ",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-12",
+      "chi_so_lop_nghien_cuu": 12,
+      "ten_lop_nghien_cuu": "Lichen Planus",
+      "ten_goi_ban_thao": "Lichen phẳng",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-13",
+      "chi_so_lop_nghien_cuu": 13,
+      "ten_lop_nghien_cuu": "Lupus Erythematosus Chronicus Discoides",
+      "ten_goi_ban_thao": "Lupus ban đỏ dạng đĩa",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-14",
+      "chi_so_lop_nghien_cuu": 14,
+      "ten_lop_nghien_cuu": "Melanoma",
+      "ten_goi_ban_thao": "U hắc tố — dấu hiệu cần khám",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "overview",
+        "symptoms",
+        "prevention"
+      ]
+    },
+    {
+      "ma_lop": "skin31-15",
+      "chi_so_lop_nghien_cuu": 15,
+      "ten_lop_nghien_cuu": "Molluscum Contagiosum",
+      "ten_goi_ban_thao": "U mềm lây",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-16",
+      "chi_so_lop_nghien_cuu": 16,
+      "ten_lop_nghien_cuu": "Mycosis Fungoides",
+      "ten_goi_ban_thao": "Mycosis fungoides",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-17",
+      "chi_so_lop_nghien_cuu": 17,
+      "ten_lop_nghien_cuu": "Neurofibromatosis",
+      "ten_goi_ban_thao": "U sợi thần kinh",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-18",
+      "chi_so_lop_nghien_cuu": 18,
+      "ten_lop_nghien_cuu": "Nevus",
+      "ten_goi_ban_thao": "Nốt ruồi tế bào sắc tố",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": true,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-19",
+      "chi_so_lop_nghien_cuu": 19,
+      "ten_lop_nghien_cuu": "Papilomatosis Confluentes And Reticulate",
+      "ten_goi_ban_thao": "Confluent and reticulated papillomatosis",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-20",
+      "chi_so_lop_nghien_cuu": 20,
+      "ten_lop_nghien_cuu": "Pediculosis Capitis",
+      "ten_goi_ban_thao": "Chấy đầu",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-21",
+      "chi_so_lop_nghien_cuu": 21,
+      "ten_lop_nghien_cuu": "Pigmented Benign Keratosis",
+      "ten_goi_ban_thao": "Pigmented Benign Keratosis — cần xác minh nhãn",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": true,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-22",
+      "chi_so_lop_nghien_cuu": 22,
+      "ten_lop_nghien_cuu": "Pityriasis Rosea",
+      "ten_goi_ban_thao": "Vảy phấn hồng",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-23",
+      "chi_so_lop_nghien_cuu": 23,
+      "ten_lop_nghien_cuu": "Porokeratosis Actinic",
+      "ten_goi_ban_thao": "Porokeratosis Actinic — cần xác minh phân nhóm",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": true,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-24",
+      "chi_so_lop_nghien_cuu": 24,
+      "ten_lop_nghien_cuu": "Psoriasis",
+      "ten_goi_ban_thao": "Vảy nến",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-25",
+      "chi_so_lop_nghien_cuu": 25,
+      "ten_lop_nghien_cuu": "Seborrheic keratosis",
+      "ten_goi_ban_thao": "Dày sừng tiết bã",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-26",
+      "chi_so_lop_nghien_cuu": 26,
+      "ten_lop_nghien_cuu": "Squamous cell carcinoma",
+      "ten_goi_ban_thao": "Ung thư biểu mô tế bào vảy ở da",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-27",
+      "chi_so_lop_nghien_cuu": 27,
+      "ten_lop_nghien_cuu": "Tinea Corporis",
+      "ten_goi_ban_thao": "Nấm da thân",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-28",
+      "chi_so_lop_nghien_cuu": 28,
+      "ten_lop_nghien_cuu": "Tinea Nigra",
+      "ten_goi_ban_thao": "Tinea nigra",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-29",
+      "chi_so_lop_nghien_cuu": 29,
+      "ten_lop_nghien_cuu": "Tungiasis",
+      "ten_goi_ban_thao": "Tungiasis",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": false,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    },
+    {
+      "ma_lop": "skin31-30",
+      "chi_so_lop_nghien_cuu": 30,
+      "ten_lop_nghien_cuu": "Vascular lesion",
+      "ten_goi_ban_thao": "Vascular lesion — nhóm tổn thương mạch máu",
+      "anh_xa_model_da_xac_minh": false,
+      "can_lam_ro_pham_vi": true,
+      "cac_muc_con_thieu": [
+        "symptoms",
+        "prevention",
+        "when_to_seek_care"
+      ]
+    }
+  ]
+}

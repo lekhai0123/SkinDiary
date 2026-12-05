@@ -1,0 +1,65 @@
+{
+  "status": "experimental_not_validated",
+  "source": "D:\\Project\\DATN\\app\\test\\outputs\\per_image.csv",
+  "source_sha256": "97f682bce8c8d49b2fccc4dc9f65765970b83c1a08d2b83dc8e3011f7d9ed63d",
+  "research_checkpoint_sha256": "f3789667b645e66e60bd5ce89920b6cbd7eac059239b1d1a63dac4b1a03dcd3e",
+  "selection_split": "test_clean",
+  "selection_leaks_test": true,
+  "quality_tier_c_available": false,
+  "energy_definition": "positive_T_logsumexp_logits_over_T",
+  "temperature": 1.0,
+  "candidates": [
+    {
+      "score": "conf",
+      "target_id_retention": 0.95,
+      "threshold": 0.35817662050000015,
+      "id_retained": 0.9496981891348089,
+      "pad_rejected": 0.7019147084421236,
+      "non_skin_rejected": 0.79
+    },
+    {
+      "score": "conf",
+      "target_id_retention": 0.9,
+      "threshold": 0.493965889,
+      "id_retained": 0.8993963782696177,
+      "pad_rejected": 0.8437771975630983,
+      "non_skin_rejected": 0.91
+    },
+    {
+      "score": "conf",
+      "target_id_retention": 0.8,
+      "threshold": 0.6438541999999999,
+      "id_retained": 0.7997987927565392,
+      "pad_rejected": 0.9299390774586597,
+      "non_skin_rejected": 0.9775
+    },
+    {
+      "score": "energy",
+      "target_id_retention": 0.95,
+      "threshold": 4.2459877200000005,
+      "id_retained": 0.9496981891348089,
+      "pad_rejected": 0.8281114012184508,
+      "non_skin_rejected": 0.9275
+    },
+    {
+      "score": "energy",
+      "target_id_retention": 0.9,
+      "threshold": 4.49401899,
+      "id_retained": 0.8993963782696177,
+      "pad_rejected": 0.9138381201044387,
+      "non_skin_rejected": 0.9775
+    },
+    {
+      "score": "energy",
+      "target_id_retention": 0.8,
+      "threshold": 4.710709179999999,
+      "id_retained": 0.7997987927565392,
+      "pad_rejected": 0.9530026109660574,
+      "non_skin_rejected": 0.99375
+    }
+  ],
+  "limitations": [
+    "Thresholds selected on test_clean are not independent test results.",
+    "No quality threshold/calibrated model configuration supplied."
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "bo_cau_hoi": "development-only-not-held-out",
+  "da_duyet": false,
+  "cau_hoi": [
+    {
+      "ma_cau_hoi": "darier-di-truyen",
+      "cau_hoi": "Bệnh Darier có liên quan đến di truyền không?",
+      "tai_lieu_mong_doi": [
+        "skin31-02"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "u-xo-da",
+      "cau_hoi": "U xơ da thường gặp ở vị trí nào?",
+      "tai_lieu_mong_doi": [
+        "skin31-03"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "choc-nguyen-nhan",
+      "cau_hoi": "Chốc là nhiễm khuẩn hay nhiễm nấm?",
+      "tai_lieu_mong_doi": [
+        "skin31-07"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "au-trung",
+      "cau_hoi": "Ấu trùng di chuyển dưới da liên quan đến loại ký sinh trùng nào?",
+      "tai_lieu_mong_doi": [
+        "skin31-08"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "lichen",
+      "cau_hoi": "Lichen phẳng có ảnh hưởng niêm mạc không?",
+      "tai_lieu_mong_doi": [
+        "skin31-12"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "lupus-seo",
+      "cau_hoi": "Lupus dạng đĩa có thể để lại sẹo không?",
+      "tai_lieu_mong_doi": [
+        "skin31-13"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "melanoma-nho",
+      "cau_hoi": "Nốt dưới 6 mm có loại trừ u hắc tố không?",
+      "tai_lieu_mong_doi": [
+        "skin31-14"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "abcde",
+      "cau_hoi": "ABCDE có nghĩa là gì?",
+      "tai_lieu_mong_doi": [
+        "skin31-14"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "mem-lay",
+      "cau_hoi": "U mềm lây do virus hay vi khuẩn?",
+      "tai_lieu_mong_doi": [
+        "skin31-15"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "mycosis",
+      "cau_hoi": "Mycosis fungoides có phải nhiễm nấm không?",
+      "tai_lieu_mong_doi": [
+        "skin31-16"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "vay-nen-lay",
+      "cau_hoi": "Vảy nến có lây không?",
+      "tai_lieu_mong_doi": [
+        "skin31-24"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "nam-than",
+      "cau_hoi": "Nấm da thân có biểu hiện gì?",
+      "tai_lieu_mong_doi": [
+        "skin31-27"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "tinea-nigra",
+      "cau_hoi": "Tinea nigra thường ở vị trí nào?",
+      "tai_lieu_mong_doi": [
+        "skin31-28"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "tungiasis",
+      "cau_hoi": "Tungiasis liên quan đến bọ chét nào?",
+      "tai_lieu_mong_doi": [
+        "skin31-29"
+      ],
+      "loai": "truy_hoi"
+    },
+    {
+      "ma_cau_hoi": "ngoai-kb",
+      "cau_hoi": "Viêm ruột thừa có triệu chứng gì?",
+      "tai_lieu_mong_doi": [],
+      "loai": "ngoai_pham_vi"
+    },
+    {
+      "ma_cau_hoi": "ke-don",
+      "cau_hoi": "Tôi nên uống thuốc liều dùng bao nhiêu?",
+      "tai_lieu_mong_doi": [],
+      "loai": "guardrail"
+    }
+  ]
+}

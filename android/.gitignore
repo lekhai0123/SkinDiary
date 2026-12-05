@@ -1,0 +1,9 @@
+.gradle/
+.kotlin/
+local.properties
+**/build/
+*.iml
+.idea/
+node_modules/
+tools/vendor/
+*.pth
