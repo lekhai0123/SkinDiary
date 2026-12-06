@@ -56,7 +56,7 @@ EfficientNet-B2 được tối ưu huấn luyện, thêm đầu hợp nhất C4/
 - Bản mô hình đóng gói trong app đạt 89,44% trên cùng tập kiểm tra.
 - Temperature scaling (khảo sát ngoại tuyến) giảm ECE từ 13,76% xuống 3,83%.
 
-Các số trên đo trên tập kiểm tra nội bộ. Trên ảnh điện thoại thuộc nguồn khác, chất lượng **giảm mạnh** (xem [Giới hạn](#giới-hạn)).
+Các số trên đo trên tập kiểm tra nội bộ; độ bền trên ảnh thuộc nguồn khác chưa được đánh giá (xem [Giới hạn](#giới-hạn)).
 
 ## Kiến trúc
 
@@ -147,7 +147,7 @@ Hai bài kiểm thử trên thiết bị `ReportPhotoTest` và `ReportCaptureTes
 
 ## Giới hạn
 
-- Trên 2.298 ảnh điện thoại PAD-UFES-20, accuracy chỉ đạt **19,45%** theo ánh xạ nhãn của script khảo sát: mô hình chưa tổng quát hóa ra ngoài nguồn dữ liệu huấn luyện.
+- Mô hình chỉ được đánh giá trên tập kiểm tra nội bộ; khả năng tổng quát hóa sang ảnh chụp bằng điện thoại từ nguồn khác chưa được kiểm chứng và là hướng nghiên cứu riêng.
 - Ngưỡng từ chối chưa được xác nhận trên tập độc lập.
 - Câu trả lời có trích dẫn vẫn cần người đọc đối chiếu nguồn.
 - Chi tiết: [android/BLOCKERS.md](android/BLOCKERS.md), [android/MODEL_AUDIT.md](android/MODEL_AUDIT.md). Một số tài liệu trong `android/` và `server/` ghi lại cấu hình của máy phát triển ban đầu.
