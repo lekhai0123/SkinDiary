@@ -21,7 +21,7 @@ $action = New-ScheduledTaskAction -Execute $powershell -WorkingDirectory (Split-
 
 $end = $Until.ToString('s')
 $every5 = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) `
-    -RepetitionInterval (New-TimeSpan -Minutes 5) -RepetitionDuration ($Until - (Get-Date))
+    -RepetitionInterval (New-TimeSpan -Minutes 2) -RepetitionDuration ($Until - (Get-Date))
 $every5.EndBoundary = $end
 $atLogon = New-ScheduledTaskTrigger -AtLogOn -User $user
 $atLogon.Delay = 'PT30S'
