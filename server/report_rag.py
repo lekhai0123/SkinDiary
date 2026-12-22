@@ -44,16 +44,17 @@ def report_snapshot():
     generation_mode(config)
     if not config.get('ready'):raise ValueError('Đang lập chỉ mục tài liệu báo cáo.')
     with AdminStore(os.environ['DATABASE_URL']).connect() as db:body,manifest=build_candidate(db,config['version'])
+    from demo_kb import extend
     if config.get('chunking'):
         from structured_report import snapshot
-        return snapshot(config,body,manifest)
+        return extend(*snapshot(config,body,manifest))
     if manifest['kb_sha256']!=config['kb_hash']:raise ValueError('Tài liệu đã thay đổi; lập chỉ mục lại.')
     kb=Knowledge([Chunk.model_validate_json(line) for line in body.splitlines()],config['version'],False,config['threshold'],MODEL,1024)
     if config.get('generation')=='grounded':
         from source_context import enrich_context
         kb.chunks=enrich_context(kb.chunks)
     retriever=ReportRetriever(kb);retriever.collection=config['collection'];retriever.activation=config['kb_hash']
-    return kb,retriever
+    return extend(kb,retriever)
 
 def install_report_routes(api,llm=None):
     from app import ChatCitation,ChatRequest,create_app

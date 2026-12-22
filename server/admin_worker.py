@@ -122,7 +122,9 @@ def process_one(store,runtime,parser=parse):
         pdf = folder/'source.pdf'
         if hashlib.sha256(pdf.read_bytes()).hexdigest()!=job['ma_bam_pdf']: raise ValueError('Hash PDF đã thay đổi.')
         if parser is parse:
-            run_parser_isolated(pdf,folder/'parsed',job['che_do_ocr'],job['thong_tin_nguon'])
+            # The database only allows auto/off/force; a marker file selects fast mode.
+            mode='fast' if (folder/'fast').exists() else job['che_do_ocr']
+            run_parser_isolated(pdf,folder/'parsed',mode,job['thong_tin_nguon'])
         else:
             # Dependency injection keeps database tests deterministic and fast.
             parser(pdf,folder/'parsed',job['che_do_ocr'],job['thong_tin_nguon'])

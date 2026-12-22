@@ -613,11 +613,81 @@ def _parse(path, output, mode='auto', source=None, target=384):
     atomic_json(output/'progress.json', progress.snapshot(len(pages), phase='complete'))
     return report, False
 
+def text_blocks(page_texts):
+    """Turn raw PDF text lines into paragraph and heading blocks, without layout models."""
+    blocks = []; lines = []
+
+    def add(label, text, page_no, box):
+        blocks.append({'id': len(blocks), 'label': label, 'text': text,
+            'provenance': [{'page_no': page_no, 'bbox': box, 'charspan': [0, len(text)]}],
+            'route': 'native', 'inside_picture': False,
+            'needs_review': quality(text)['suspect_text']})
+
+    for page_no, (text, width, height) in enumerate(page_texts, 1):
+        box = {'l': 0, 't': 0, 'r': width, 'b': height, 'coord_origin': 'TOPLEFT'}
+        def flush():
+            if lines:
+                add('text', ' '.join(lines), page_no, box)
+                lines.clear()
+        for line in unicodedata.normalize('NFC', text).splitlines():
+            line = ' '.join(line.split())
+            if not line or line.isdigit():
+                continue
+            numbered = re.match(r'(\d+(\.\d+)*\.?|[IVX]+\.) ', line)
+            if len(line) < 100 and not line.endswith(('.', ';', ',')) and (line.isupper() or numbered):
+                flush()
+                add('section_header', line, page_no, box)
+                continue
+            if re.match(r'([-+•*]|[a-zđ]\)) ', line):
+                flush()
+            lines.append(line)
+            if line.endswith(('.', ':', '?', '!')):
+                flush()
+        flush()
+    return blocks
+
+def _parse_fast(path, output, source=None, target=384):
+    """Read only the PDF's own text layer: no Docling, OCR, tables or GPU."""
+    validate_source(source)
+    import pypdfium2 as pdfium
+    from tokenizers import Tokenizer
+    start = time.perf_counter()
+    path = Path(path).resolve()
+    sha = hashlib.sha256(path.read_bytes()).hexdigest()
+    pages = preflight(path, 'off')
+    page_texts = []
+    with pdfium.PdfDocument(str(path)) as pdf:
+        for index in range(len(pdf)):
+            page = pdf[index]; tp = page.get_textpage()
+            page_texts.append((tp.get_text_range(), *page.get_size()))
+            tp.close(); page.close()
+    blocks = text_blocks(page_texts)
+    tokenizer = Tokenizer.from_file(str(ROOT.parent / 'embedding/cache/hub/models--BAAI--bge-m3/snapshots'
+                                        / REVISION / 'tokenizer.json'))
+    chunks = split_blocks(blocks, lambda s: len(tokenizer.encode(s).ids), target)
+    settings = {'pipeline': PIPELINE_VERSION, 'mode': 'fast', 'accelerator': 'cpu',
+                'target': target, 'tokenizer': REVISION, 'source': source}
+    found_pages = {p['page_no'] for b in blocks for p in b['provenance']}
+    empty_pages = [p['page'] for p in pages if p['page'] not in found_pages]
+    report = {'cache_key': hashlib.sha256(json.dumps([sha, settings], sort_keys=True).encode()).hexdigest(),
+        'sha256': sha, 'settings': settings, 'source': source,
+        'status': 'needs_review' if empty_pages else 'draft',
+        'issues': [], 'pages': pages, 'blocks': blocks, 'chunks': chunks,
+        'confidence': [], 'empty_pages_requiring_review': empty_pages,
+        'seconds': round(time.perf_counter()-start, 3),
+        'warnings': ['Fast mode reads the text layer only; tables, images and reading order are not analysed.']}
+    output = Path(output); output.mkdir(parents=True, exist_ok=True)
+    write_preview(report, output)
+    atomic_json(output/'document.json', report)
+    return report, False
+
 def parse(path, output, mode='auto', source=None, target=384):
     from filelock import FileLock, Timeout
     (ROOT / 'cache').mkdir(exist_ok=True)
     try:
         with FileLock(str(ROOT / 'cache/ingestion.lock'), timeout=0):
+            if mode == 'fast':
+                return _parse_fast(path, output, source, target)
             return _parse(path, output, mode, source, target)
     except Timeout as exc:
         raise ParserBusyError('Another PDF/OCR job is running. Retry after it finishes.') from exc
@@ -626,7 +696,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('pdf', type=Path)
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--mode', choices=['auto', 'off', 'force'], default='auto')
+    parser.add_argument('--mode', choices=['auto', 'off', 'force', 'fast'], default='auto')
     parser.add_argument('--metadata', type=Path, help='Official source title, issuer, URL, version/year')
     parser.add_argument('--tokens', type=int, default=384)
     args = parser.parse_args()

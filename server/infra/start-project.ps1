@@ -31,7 +31,7 @@ function Start-LocalApi($port,$pythonPath,$arguments,$logName,$kind) {
     }
     if(!(Test-Path -LiteralPath $pythonPath)) {throw "Python environment missing: $pythonPath"}
     $apiProcess=Start-Process -FilePath $pythonPath -ArgumentList $arguments -WorkingDirectory $projectServer -WindowStyle Hidden -RedirectStandardOutput (Join-Path $runtimeDirectory "$logName.out.log") -RedirectStandardError (Join-Path $runtimeDirectory "$logName.err.log") -PassThru
-    Wait-LocalServiceReady -Process $apiProcess -Port $port -Kind $kind -ServiceName $logName -TimeoutMilliseconds 60000 | Out-Null
+    Wait-LocalServiceReady -Process $apiProcess -Port $port -Kind $kind -ServiceName $logName -TimeoutMilliseconds 180000 | Out-Null
     Register-ProjectListener -Port $port -Service $logName -ExpectedExecutable $pythonPath -CommandPattern $pattern -RuntimeDirectory $runtimeDirectory | Out-Null
 }
 $env:HF_HOME=Join-Path $projectServer 'embedding/cache'

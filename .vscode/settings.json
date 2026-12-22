@@ -1,0 +1,30 @@
+{
+  // Chỉ ẨN khỏi cây file và ô tìm kiếm của VS Code, không xóa hay di chuyển gì.
+  // Muốn hiện lại tất cả: xóa (hoặc đổi tên) file này.
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/.env": true,
+    ".venv": true,
+    "test": true,
+    "{HUONG_DAN_TEST_TOAN_BO_PROJECT,PROJECT-FINAL-CHECKLIST}.md": true,
+
+    "android/{.agents,.github,.gradle,.kotlin,build,node_modules,design,openspec,tools}": true,
+    "android/app/build": true,
+    "android/*.{md,log,sqlite,pth,json}": true,
+
+    "server/test_*.py": true,
+    "server/experiment_*.py": true,
+    "server/smoke_*.py": true,
+    "server/{build_structured_candidate,compare_structured_candidate,index_structured_candidate,activate_structured_report,evaluate_draft_kb,inspect_rechunk}.py": true,
+    "server/{experiments,snapshots}": true,
+    "server/*.md": true,
+    "server/admin/*.{md,json,cjs}": true,
+    "server/kb/*.md": true,
+    "server/infra/{runtime,backups,postgres-data,qdrant-storage,review-materials,tests}": true,
+    "server/ocr/{.env,cache,output,paddle-cache,fixtures,tessdata}": true,
+    "server/ocr/{benchmark*,test_*,verify_outputs*,VERIFICATION*}": true,
+    "server/embedding/{.venv,cache}": true,
+    "server/reranker/{.venv,cache}": true
+  }
+}

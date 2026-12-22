@@ -294,7 +294,7 @@ class LMStudio:
             raise ValueError('Unexpected LLM schema')
         return [{'source_id':sentences[a][0].id,'quote':sentences[a][1]} for a in dict.fromkeys(selected[:3])]
 
-def create_app(knowledge:Knowledge|None=None,llm:LMStudio|None=None,journal:PostgresJournal|None=None,retriever=None,knowledge_provider=None) -> FastAPI:
+def create_app(knowledge:Knowledge|None=None,llm:LMStudio|None=None,journal:PostgresJournal|None=None,retriever=None,knowledge_provider=None,library_extras=None) -> FastAPI:
     kb=knowledge or load_knowledge(Path(os.environ.get('KB_DIR',ROOT/'data')))
     model=llm or LMStudio(os.environ.get('LM_STUDIO_URL','http://127.0.0.1:1234/v1'),os.environ.get('LM_STUDIO_MODEL','gemma-4-e2b-it'))
     api=FastAPI(title='Skin Diary — text-only assistant',version=API_VERSION)
@@ -434,19 +434,23 @@ def create_app(knowledge:Knowledge|None=None,llm:LMStudio|None=None,journal:Post
                     classes.setdefault(chunk.class_id,{'class_id':chunk.class_id,'title':chunk.title})
         return {'items':list(classes.values()),'version':kb.version}
 
+    def library_chunks(kb):
+        chunks=[chunk for chunk in kb.chunks if kb.validated and chunk.verified]
+        # Documents approved with the demo button are listed next to the released ones.
+        return chunks+[Chunk.model_validate(row) for row in library_extras()] if library_extras else chunks
+
     @api.get('/api/library',response_model=LibraryDocumentListReply,responses=api_error_responses(500))
     def library_documents():
         kb,_=snapshot();documents={}
-        if kb.validated:
-            for chunk in kb.chunks:
-                if not chunk.verified:continue
-                identifier=library_document_id(chunk)
-                item=documents.setdefault(identifier,{
-                    'document_id':identifier,'title':chunk.title,'source_url':chunk.source_url,
-                    'publisher':chunk.publisher or chunk.don_vi_xuat_ban,
-                    'publication_year':chunk.publication_year,'document_version':chunk.document_version,
-                    'chunk_count':0,'pages':set()})
-                item['chunk_count']+=1;item['pages'].update(chunk.pages)
+        for chunk in library_chunks(kb):
+            identifier=library_document_id(chunk)
+            item=documents.setdefault(identifier,{
+                'document_id':identifier,'title':chunk.title,'source_url':chunk.source_url,
+                'publisher':chunk.publisher or chunk.don_vi_xuat_ban,
+                'publication_year':chunk.publication_year,'document_version':chunk.document_version,
+                'chunk_count':0,'pages':set()})
+            item['chunk_count']+=1;item['pages'].update(chunk.pages)
+            if len(chunk.title)<len(item['title']):item['title']=chunk.title
         items=[]
         for item in documents.values():
             item['pages']=sorted(item['pages']);items.append(item)
@@ -457,9 +461,9 @@ def create_app(knowledge:Knowledge|None=None,llm:LMStudio|None=None,journal:Post
              responses=api_error_responses(404,422))
     def library_document(document_id:str,offset:int=Query(default=0,ge=0),limit:int=Query(default=30,ge=1,le=100)):
         kb,_=snapshot()
-        chunks=[chunk for chunk in kb.chunks if kb.validated and chunk.verified and library_document_id(chunk)==document_id]
+        chunks=[chunk for chunk in library_chunks(kb) if library_document_id(chunk)==document_id]
         if not chunks:raise HTTPException(404,'Tài liệu không có trong kho kiến thức đang phục vụ.')
-        return {'document_id':document_id,'title':chunks[0].title,'total_chunks':len(chunks),
+        return {'document_id':document_id,'title':min((chunk.title for chunk in chunks),key=len),'total_chunks':len(chunks),
             'offset':offset,'limit':limit,'chunks':chunks[offset:offset+limit],'version':kb.version}
 
     @api.post('/api/chat',response_model=ChatReply,
@@ -521,6 +525,7 @@ def active_provider():
 if store:
     from admin_store import AdminStore
     AdminStore(os.environ['DATABASE_URL']).initialize()
-app=create_app(knowledge=production_kb,journal=store,retriever=QdrantKnowledge(production_kb),knowledge_provider=active_provider if store else None)
+from demo_kb import extra_rows
+app=create_app(library_extras=extra_rows,knowledge=production_kb,journal=store,retriever=QdrantKnowledge(production_kb),knowledge_provider=active_provider if store else None)
 from report_rag import install_report_routes
 install_report_routes(app)

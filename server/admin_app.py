@@ -181,7 +181,8 @@ def create_admin(store=None, runtime=None, origin='http://127.0.0.1:8767',qa_eva
             'Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; frame-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'self'"})
         return response
     def check_origin(request):
-        if request.headers.get('origin') != origin:
+        # ADMIN_PUBLIC_ORIGIN (.env) allows one extra tunnel hostname, e.g. https://admin.example.com
+        if request.headers.get('origin') not in {origin, os.environ.get('ADMIN_PUBLIC_ORIGIN') or origin}:
             raise HTTPException(403,'Yêu cầu phải xuất phát từ cổng quản trị cục bộ.')
     def user(request: Request):
         session = store.session(request.cookies.get('admin_session'))
@@ -234,7 +235,8 @@ def create_admin(store=None, runtime=None, origin='http://127.0.0.1:8767',qa_eva
     def jobs(session=Depends(user)):
         with store.connect() as db:
             rows=db.execute('SELECT ma_tac_vu,ten_tap_tin,thong_tin_nguon,trang_thai,ngay_tao,ma_phien_ban,ma_bam_pdf FROM tac_vu_nhap_tai_lieu ORDER BY ngay_tao DESC LIMIT 100').fetchall()
-        return {'items':[attach_progress(row) for row in rows]}
+        import demo_kb
+        return {'items':[attach_progress(row)|{'demo_published':demo_kb.is_published(row['ma_tac_vu'])} for row in rows]}
     @api.get('/api/admin/versions')
     def versions(session=Depends(user)):
         from kb_pipeline import digest
@@ -436,7 +438,7 @@ def create_admin(store=None, runtime=None, origin='http://127.0.0.1:8767',qa_eva
         return {'revoked':True,'affected_versions':affected}
     @api.post('/api/admin/jobs',status_code=202)
     async def upload(file:UploadFile,metadata:str=Form(...),mode:str=Form('auto'),session=Depends(user)):
-        if mode not in ('auto','off','force'): raise HTTPException(422,'Chế độ OCR không hợp lệ.')
+        if mode not in ('auto','off','force','fast'): raise HTTPException(422,'Chế độ OCR không hợp lệ.')
         try:
             source = json.loads(metadata); validate_source(source)
         except (ValueError,TypeError) as exc: raise HTTPException(422,str(exc))
@@ -452,14 +454,16 @@ def create_admin(store=None, runtime=None, origin='http://127.0.0.1:8767',qa_eva
                     stream.write(chunk); digest.update(chunk)
             with path.open('rb') as stream:
                 if not stream.read(1024).lstrip().startswith(b'%PDF-'): raise HTTPException(422,'Tệp không có định dạng PDF hợp lệ.')
+            # Fast mode: see admin_worker.process_one.
+            if mode=='fast': (folder/'fast').touch()
             def persist_upload():
                 with store.connect() as db:
                     db.execute('INSERT INTO tac_vu_nhap_tai_lieu(ma_tac_vu,ten_tap_tin,ma_bam_pdf,thong_tin_nguon,che_do_ocr,nguoi_tao) VALUES (%s,%s,%s,%s,%s,%s)',
-                        (identifier,filename,digest.hexdigest(),Jsonb(source),mode,session['ten_dang_nhap']))
+                        (identifier,filename,digest.hexdigest(),Jsonb(source),'off' if mode=='fast' else mode,session['ten_dang_nhap']))
                     store.audit(db,session['ten_dang_nhap'],'nhap_pdf',identifier,{'sha256':digest.hexdigest(),'bytes':size})
             await asyncio.to_thread(persist_upload)
         except Exception:
-            path.unlink(missing_ok=True); folder.rmdir(); raise
+            path.unlink(missing_ok=True); (folder/'fast').unlink(missing_ok=True); folder.rmdir(); raise
         finally: await file.close()
         return {'id':str(identifier),'status':'cho_xu_ly'}
     def find(identifier):
@@ -473,7 +477,23 @@ def create_admin(store=None, runtime=None, origin='http://127.0.0.1:8767',qa_eva
         from kb_pipeline import digest
         job['correction_hash']=digest(job['corrections'])
         from page_review import prepare_view
-        return prepare_view(store,job)
+        import demo_kb
+        return prepare_view(store,job)|{'demo_published':demo_kb.is_published(job['ma_tac_vu'])}
+    @api.post('/api/admin/jobs/{identifier}/demo-publish')
+    async def demo_publish(identifier:UUID,session=Depends(user)):
+        import demo_kb
+        from page_review import prepare_view
+        job=await asyncio.to_thread(find,identifier)
+        if not job['ket_qua']: raise HTTPException(409,'Tài liệu chưa parse xong.')
+        # Apply page decisions so excluded pages stay out and recovered pages go in.
+        job=await asyncio.to_thread(prepare_view,store,job)
+        try: count=await demo_kb.publish(job,session['ten_dang_nhap'])
+        except ValueError as exc: raise HTTPException(409,str(exc))
+        return {'chunks':count}
+    @api.post('/api/admin/jobs/{identifier}/demo-remove')
+    async def demo_remove(identifier:UUID,session=Depends(user)):
+        import demo_kb
+        return {'chunks':await demo_kb.remove(identifier)}
     @api.post('/api/admin/jobs/{identifier}/pages/decision')
     def page_decision(identifier:UUID,data:PageDecision,session=Depends(user)):
         from page_review import decide_pages
@@ -582,6 +602,7 @@ def create_admin(store=None, runtime=None, origin='http://127.0.0.1:8767',qa_eva
         with store.connect() as db:
             row = db.execute("UPDATE tac_vu_nhap_tai_lieu SET trang_thai='cho_xu_ly',che_do_ocr=%s,ket_qua=NULL,ma_bam_ket_qua=NULL,thong_bao_loi=NULL WHERE ma_tac_vu=%s AND trang_thai IN ('loi','can_kiem_tra','cho_duyet') RETURNING ma_tac_vu",(data.mode,identifier)).fetchone()
             if not row: raise HTTPException(409,'Không thể xử lý lại tài liệu đã duyệt hoặc đang xử lý.')
+            (runtime/str(identifier)/'fast').unlink(missing_ok=True)
             store.audit(db,session['ten_dang_nhap'],'xu_ly_lai',identifier,{'mode':data.mode})
         return {'ok':True}
     return api
